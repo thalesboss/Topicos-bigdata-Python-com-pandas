@@ -104,8 +104,8 @@ Topicos-bigdata-Python-com-pandas/
 │   └── RelatorioTecnologia.csv   # Base de dados principal (CSV)
 ├── etl.ipynb                     # Notebook de ETL, agregações e gráficos Matplotlib
 ├── etl2.ipynb                    # Notebook de modelagem dimensional e ranking de criticidade
-├── Relatorio Tecnologia.csv      # Cópia da base na raiz (utilizada pelo etl.ipynb)
-├── Relatorio Tecnologia.xlsx     # Planilha original de referência
+├── Relatorio Final Extensivo     # Relatório detalhando os passos,resoluções e conclusões do problema
+├── Requistos Funcionais          # PDF contendo o levantamento de requisitos e sua ordem de prioridade
 ├── slide2_familias.png           # Gráfico: total de falhas por família
 ├── slide3_empilhado.png          # Gráfico: falhas empilhadas por trimestre
 ├── slide4_evolucao.png           # Gráfico: evolução trimestral por equipamento
@@ -236,8 +236,8 @@ Topicos-bigdata-Python-com-pandas/
 │   └── RelatorioTecnologia.csv   # Main dataset (CSV)
 ├── etl.ipynb                     # ETL, aggregations, and Matplotlib charts
 ├── etl2.ipynb                    # Dimensional modeling and criticality ranking
-├── Relatorio Tecnologia.csv      # Root copy of the dataset (used by etl.ipynb)
-├── Relatorio Tecnologia.xlsx     # Original reference spreadsheet
+├── Relatorio Final Extensivo     # Report detailing the steps, resolutions, and conclusions regarding the problem
+├── Requistos Funcionais          # PDF containing the requirements gathering and their order of priority
 ├── slide2_familias.png           # Chart: total failures by equipment family
 ├── slide3_empilhado.png          # Chart: stacked failures by quarter
 ├── slide4_evolucao.png           # Chart: quarterly evolution per equipment
